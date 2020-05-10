@@ -26,18 +26,3 @@
 1. git checkout branchName
 1. git merge nameBranch
 1. git branch -d name_branch (-D если ветка не была смержина)
-## Как выложить код на git hub и задать SSH ключи
-1. git remote add origin /ссылка/
-1. git remote –v  -  список удаленных репозиториев
-1. mkdir ~/.ssh 
-1. cd ~/.ssh
-1. ssh-keygen –t rsa –b 4096 –C "dasha.gorbatyuk.97@mail.ru"   - создать ключи
-1. задать имя
-1. задать пароль
-1. добавить публичный ключ на гитхаб
-1. vim ~/.ssh/config - заходим в файл конфигураций
-1. Добавляем туда 
-* Host github.com
-* (Tab)IdentityFile ~/.ssh/nameKey
-1. ssh –T git@github.com   - проверить добавления ключей    
-1. git push –u origin  - отправили наш проект в удаленный репозиторий.
