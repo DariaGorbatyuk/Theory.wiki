@@ -26,3 +26,5 @@
 1. git checkout branchName
 1. git merge nameBranch
 1. git branch -d name_branch (-D если ветка не была смержина)
+1. git checkout -b newName <хэш> - создали новую ветку и сразу перешли в нее.
+1. git rebase branchName - это как merge для маленьких лок слияний(красиво переписывает ист коммитов)
